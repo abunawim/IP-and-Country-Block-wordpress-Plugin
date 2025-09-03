@@ -1,0 +1,89 @@
+# Copyright (C) 2024 abunawim
+# This file is distributed under the same license as the IP and Country Block plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: IP and Country Block 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ip-and-country-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: ip-and-country-block\n"
+
+#. Plugin Name of the plugin
+msgid "IP and Country Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://github.com/abunawim/ip-and-country-block"
+msgstr ""
+
+#. Description of the plugin
+msgid "Block users based on their IP addresses and countries to enhance website security and control access."
+msgstr ""
+
+#. Author of the plugin
+msgid "abunawim"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://github.com/abunawim"
+msgstr ""
+
+msgid "Access denied. Your IP or country has been blocked."
+msgstr ""
+
+msgid "IP and Country Block Settings"
+msgstr ""
+
+msgid "IP & Country Block"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Enable IP Blocking"
+msgstr ""
+
+msgid "Enable blocking based on IP addresses"
+msgstr ""
+
+msgid "Blocked IP Addresses"
+msgstr ""
+
+msgid "Enter one IP address or IP range (CIDR notation) per line. Example: 192.168.1.1 or 192.168.1.0/24"
+msgstr ""
+
+msgid "Whitelist IP Addresses"
+msgstr ""
+
+msgid "Enter IP addresses that should never be blocked, one per line."
+msgstr ""
+
+msgid "Enable Country Blocking"
+msgstr ""
+
+msgid "Enable blocking based on countries"
+msgstr ""
+
+msgid "Blocked Countries"
+msgstr ""
+
+msgid "Hold Ctrl (Cmd on Mac) to select multiple countries."
+msgstr ""
+
+msgid "Block Message"
+msgstr ""
+
+msgid "Message displayed to blocked users."
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Access Denied"
+msgstr ""

@@ -1,0 +1,22 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+
+.ip-and-country-block-admin {
+  /* Admin styles */
+}
+
+.ip-and-country-block-admin .form-table th {
+  width: 200px;
+}
+
+.ip-and-country-block-admin .large-text {
+  width: 100%;
+  max-width: 500px;
+}
+
+.ip-and-country-block-admin .description {
+  font-style: italic;
+  color: #666;
+}
